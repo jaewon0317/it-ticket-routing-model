@@ -1,0 +1,9 @@
+2025-12-15 11:34:30,209 - 삭제 전 전체 데이터 수: 59281
+2025-12-15 11:34:30,223 - 제외된 카테고리: ['Software-Applications', 'Hardware-Infrastructure']
+2025-12-15 11:34:30,226 - 필터링 후 남은 데이터 수: 46433
+2025-12-15 11:34:30,226 - 남은 카테고리 목록: ['Network' 'Programming-Development' 'Security' 'Storage-SAN'
+ 'Virtualization']
+2025-12-15 11:34:30,254 - 필터링된 데이터 중 8000개 추출 (Stratified)
+2025-12-15 11:34:30,263 - 최종 학습 클래스 수: 5개
+2025-12-15 11:34:33,932 - 
+===== 학습 시작 (Epochs: 6, Save Policy: Best Accuracy) =====
