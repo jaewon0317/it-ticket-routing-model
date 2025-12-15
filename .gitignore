@@ -39,10 +39,18 @@ Thumbs.db
 data/**
 !data/.gitkeep
 !data/urls/.gitkeep
-output/**
-!output/.gitkeep
-!output/*/
-!output/*/.gitkeep
+
+# Output - exclude models but keep images
+output/**/*.safetensors
+output/**/*.pkl
+output/**/*.model
+output/**/*.bin
+output/**/*.json
+output/**/*.txt
+output/**/*.docx
+!output/**/*.png
+!output/**/*.jpg
+!output/**/*.jpeg
 
 # Environment
 .env
